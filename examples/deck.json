@@ -1,0 +1,69 @@
+[
+  {
+    "type": "cover",
+    "brand": "DAILY BRIEF",
+    "num": "01 / 06",
+    "accent": "#7CE3A8",
+    "big": "DEC 06",
+    "headline": "Five things that moved the tech world today",
+    "foot": "A 60-second read. Cards 02-05 are the details, card 06 is the recap.",
+    "out": "01_cover.jpg"
+  },
+  {
+    "type": "point",
+    "brand": "DAILY BRIEF",
+    "num": "02 / 06",
+    "kicker": "OPEN MODELS",
+    "big": "1",
+    "headline": "An open-weight model matches last year's frontier at a tenth of the cost",
+    "foot": "Benchmarks are self-reported, but the price-per-token gap is already showing up in production bills.",
+    "out": "02_point.jpg"
+  },
+  {
+    "type": "point",
+    "brand": "DAILY BRIEF",
+    "num": "03 / 06",
+    "kicker": "SHORT-FORM VIDEO",
+    "big": "92%",
+    "headline": "Vertical-first creators now take most of the watch time",
+    "foot": "Feeds reward the first two seconds. Framing for the safe area is no longer optional.",
+    "out": "03_point.jpg"
+  },
+  {
+    "type": "impact",
+    "brand": "DAILY BRIEF",
+    "num": "04 / 06",
+    "kicker": "WHY IT MATTERS",
+    "big": "2x",
+    "headline": "A solo builder with a good pipeline can now ship a daily series",
+    "foot": "The bottleneck moved from rendering to choosing what to make.",
+    "head_size": 44,
+    "out": "04_impact.jpg"
+  },
+  {
+    "type": "point",
+    "brand": "DAILY BRIEF",
+    "num": "05 / 06",
+    "kicker": "TOOLING",
+    "big": "30s",
+    "headline": "A 10-panel episode becomes a full deck in half a minute",
+    "foot": "One converter, one renderer, no manual layout.",
+    "out": "05_point.jpg"
+  },
+  {
+    "type": "end",
+    "brand": "DAILY BRIEF",
+    "num": "06 / 06",
+    "kicker": "RECAP",
+    "accent": "#7CE3A8",
+    "headline": "Three lines to take away",
+    "lines": [
+      "Open weights closed the price gap before they closed the quality gap.",
+      "Vertical framing is a format decision, not a crop decision.",
+      "Automation moves the bottleneck to taste."
+    ],
+    "cta": "Follow for the daily 6-card brief.",
+    "cta2": "Rendered automatically from a JSON deck.",
+    "out": "06_end.jpg"
+  }
+]
